@@ -122,7 +122,7 @@ const DashboardScreen = ({ navigation }) => {
     <SafeAreaView style={styles.safeArea}>
       <StatusBar barStyle="light-content" backgroundColor={COLORS.background} />
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>Product Name</Text>
+        <Text style={styles.headerTitle}>Product Listing</Text>
       </View>
 
       <View style={styles.searchContainer}>
